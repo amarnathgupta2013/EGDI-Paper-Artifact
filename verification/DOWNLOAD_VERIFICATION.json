@@ -1,0 +1,36 @@
+{
+  "repo": "amarnathgupta2013/EGDI-Paper-Artifact",
+  "tag": "paper-20261128",
+  "assets": {
+    "ASSEMBLE.cmd": {
+      "bytes": 952,
+      "sha256": "567b191c356b827632805325a49fe9aa3681c32f1605a74ed8bb08ecd24f9940",
+      "server_digest_verified": true
+    },
+    "ASSET_MANIFEST.json": {
+      "bytes": 523,
+      "sha256": "51ee0e997837312227007d0e4637d1e69157ae0fca8ed3ff580699be126777cc",
+      "server_digest_verified": true
+    },
+    "SHA256SUMS.txt": {
+      "bytes": 289,
+      "sha256": "4113a944a870abf07e58570fd5b958c18596208db354a230ac05247ec26ebbbe",
+      "server_digest_verified": true
+    },
+    "EGDI-Paper-Artifact.zip.part002": {
+      "bytes": 960986241,
+      "sha256": "cff21efa6b10001c6f2117e5d9b370edd84eb9ba9c119a8fa0aefcfe04f6ce27",
+      "server_digest_verified": true
+    },
+    "EGDI-Paper-Artifact.zip.part001": {
+      "bytes": 1600000000,
+      "sha256": "e29de63f828b9f39f7989ac4431fd0add8c085d18005de5b0d94d62aa1b7b1a6",
+      "server_digest_verified": true
+    }
+  },
+  "full_hosted_download_verified": true,
+  "archive_sha256": "7ada2236d8171edcab47a9ae580742c08fc3b4fc6238d3bf874a94a3b21508b1",
+  "archive_bytes": 2560986241,
+  "assembly_script_downloaded_and_verified": true,
+  "authentication_scope": "Authenticated draft-release download; public availability checked separately"
+}

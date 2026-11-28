@@ -2,6 +2,14 @@
 
 ## Preparation
 
+The download is hosted at <https://github.com/amarnathgupta2013/EGDI-Paper-Artifact/releases>.
+Use the release assets, not GitHub's automatically generated source-code ZIP.
+For a multipart release, download every `EGDI-Paper-Artifact.zip.partNNN`,
+`ASSEMBLE.cmd`, `ASSET_MANIFEST.json` and `SHA256SUMS.txt` into one directory.
+Open Command Prompt in that directory and run `ASSEMBLE.cmd`. It creates the ZIP,
+verifies its SHA-256 checksum and refuses to overwrite an existing archive.
+Do not extract individual parts.
+
 Extract the complete ZIP to a short local Windows x64 path (for example, `C:\EGDI`) to avoid Windows path-length restrictions. Do not run from inside the ZIP. Keep its directory structure intact. Use a separate writable work directory with sufficient free space; the work directory must not be inside `FEDER` or `ADIL`. A bundled Python runtime, Node runtime, SWI-Prolog runtime, and reader dependencies are supplied. No API key, PostgreSQL, Neo4j, external service, or paid model call is required.
 
 Run commands from the extracted artifact directory in Command Prompt or PowerShell. In PowerShell use `./run.cmd` in place of `run.cmd`.

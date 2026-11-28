@@ -1,0 +1,30 @@
+{
+  "archive": "EGDI-Paper-Artifact.zip",
+  "sha256": "7ada2236d8171edcab47a9ae580742c08fc3b4fc6238d3bf874a94a3b21508b1",
+  "bytes": 2560986241,
+  "extraction_member_crc_checks": true,
+  "duplicate_entries": false,
+  "all_manifest_hashes_verified": true,
+  "extracted_runtime_tests": 51,
+  "isolation_checks": 4,
+  "m28": {
+    "reported_inputs": "proved",
+    "numerical_verification": "open"
+  },
+  "commands": [
+    {
+      "command": "verify",
+      "seconds": 344.4006097000092
+    },
+    {
+      "command": "m28",
+      "seconds": 107.16935799992643
+    },
+    {
+      "command": "tests",
+      "seconds": 84.62593290000223
+    }
+  ],
+  "elapsed_seconds": 812.1170789001044,
+  "scientific_replay_boundary": "Full paired and ERDA replay not certified by these package checks"
+}
