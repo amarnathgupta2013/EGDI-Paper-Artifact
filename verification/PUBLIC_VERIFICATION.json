@@ -1,0 +1,18 @@
+{
+  "release": "https://github.com/amarnathgupta2013/EGDI-Paper-Artifact/releases/tag/paper-20261128",
+  "anonymous_checksum_download_verified": true,
+  "public_part_checks": [
+    {
+      "asset": "EGDI-Paper-Artifact.zip.part001",
+      "http_status": 206,
+      "anonymous_prefix_matches": true
+    },
+    {
+      "asset": "EGDI-Paper-Artifact.zip.part002",
+      "http_status": 206,
+      "anonymous_prefix_matches": true
+    }
+  ],
+  "checked_at_utc": "2026-11-28T11:21:17.446951+00:00",
+  "full_download": "See DOWNLOAD_VERIFICATION.json for full authenticated download and byte-exact reassembly before publication"
+}
